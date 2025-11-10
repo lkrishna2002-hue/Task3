@@ -1,0 +1,4 @@
+[2024-11-03 14:30:15] INFO: Starting backup of /home/user/documents
+[2024-11-03 14:30:45] SUCCESS: Backup created: backup-2024-11-03-1430.tar.gz
+[2024-11-03 14:30:46] INFO: Checksum verified successfully
+[2024-11-03 14:30:50] INFO: Deleted old backup: backup-2024-10-05-0900.tar.gz
